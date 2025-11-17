@@ -1,0 +1,12 @@
+services:
+  # Servico 1: O site estatico Nginx (Passo 1 da atividade)
+  meu-site-nginx:
+    build: . # "Construa a imagem usando o Dockerfile na pasta atual (.)"
+    ports:
+      - "8080:80" # Mapeia a porta 8080 do seu PC para a porta 80 do container
+
+  # Servico 2: O "outro app simples" (Passo 1 da atividade)
+  outro-app-simples:
+    image: httpd:alpine # "Use a imagem 'httpd:alpine' (Apache) pronta do Docker Hub"
+    ports:
+      - "8081:80" # Mapeia a porta 8081 do seu PC para a porta 80 do container
